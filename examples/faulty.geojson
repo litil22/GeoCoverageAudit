@@ -1,0 +1,1 @@
+{"type":"FeatureCollection","features":[{"type":"Feature","id":"same","properties":{"iso_a2":"AA"},"geometry":{"type":"Polygon","coordinates":[[[0,0],[1,0],[1,1],[0,1]]]}},{"type":"Feature","id":"same","properties":{"iso_a2":"AA"},"geometry":{"type":"Point","coordinates":[190,5]}},{"type":"Feature","id":"c","properties":{"iso_a2":"CC"},"geometry":null}]}

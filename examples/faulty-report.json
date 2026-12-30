@@ -1,0 +1,89 @@
+{
+  "code_property": "iso_a2",
+  "duplicate_codes": [
+    {
+      "code": "AA",
+      "feature_indices": [
+        0,
+        1
+      ]
+    }
+  ],
+  "duplicate_ids": [
+    {
+      "feature_indices": [
+        0,
+        1
+      ],
+      "type": "string",
+      "value": "same"
+    }
+  ],
+  "error_count": 6,
+  "feature_count": 3,
+  "geometry_types": {
+    "Point": 1,
+    "Polygon": 1,
+    "null": 1
+  },
+  "issues": [
+    {
+      "kind": "ring_not_closed",
+      "message": "First and last positions differ",
+      "path": "$.features[0].geometry.coordinates[0]",
+      "severity": "error"
+    },
+    {
+      "kind": "coordinate_range",
+      "message": "Longitude/latitude outside WGS84 limits",
+      "path": "$.features[1].geometry.coordinates",
+      "severity": "error"
+    },
+    {
+      "kind": "unexpected_code",
+      "message": "Code CC absent from supplied reference",
+      "path": "$.features[2].properties",
+      "severity": "error"
+    },
+    {
+      "kind": "null_geometry",
+      "message": "Feature has no geometry",
+      "path": "$.features[2].geometry",
+      "severity": "warning"
+    },
+    {
+      "kind": "missing_reference_code",
+      "message": "No feature carries reference code BB",
+      "path": "$.features",
+      "severity": "error"
+    },
+    {
+      "kind": "duplicate_code",
+      "message": "Repeated declared code AA",
+      "path": "$.features",
+      "severity": "error"
+    },
+    {
+      "kind": "duplicate_id",
+      "message": "Repeated feature ID (string)",
+      "path": "$.features",
+      "severity": "error"
+    }
+  ],
+  "issues_truncated": false,
+  "limitations": "Exact declared-code and structural coordinate audit only; not topology, current boundaries, area completeness, or sovereignty.",
+  "matched_codes": [
+    "AA"
+  ],
+  "missing_codes": [
+    "BB"
+  ],
+  "mode": "country",
+  "reference_count": 2,
+  "schema_version": 1,
+  "unexpected_codes": [
+    "CC"
+  ],
+  "valid_numeric_positions": 5,
+  "warning_count": 1
+}

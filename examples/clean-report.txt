@@ -1,0 +1,11 @@
+GeoCoverageAudit · country coverage
+Features: 2 | Reference: 2 | Matched codes: 2
+Errors: 0 | Warnings: 0
+Missing codes: none
+Unexpected codes: none
+Repeated codes: 0 | Repeated IDs: 0
+Geometry types: {"Point": 1, "Polygon": 1}
+Finite numeric positions: 6
+
+
+Exact declared-code and structural coordinate audit only; not topology, current boundaries, area completeness, or sovereignty.

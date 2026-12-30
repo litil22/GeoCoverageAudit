@@ -1,0 +1,23 @@
+test_clean_exact (test_audit.AuditTests.test_clean_exact) ... ok
+test_cli_exit_contract (test_audit.AuditTests.test_cli_exit_contract) ... ok
+test_csv_and_iso_reference_load (test_audit.AuditTests.test_csv_and_iso_reference_load) ... ok
+test_deterministic_reference_order (test_audit.AuditTests.test_deterministic_reference_order) ... ok
+test_explicit_id_no_type_coercion (test_audit.AuditTests.test_explicit_id_no_type_coercion) ... ok
+test_geometry_children_and_depth (test_audit.AuditTests.test_geometry_children_and_depth) ... ok
+test_geometry_types (test_audit.AuditTests.test_geometry_types) ... ok
+test_invalid_coordinates (test_audit.AuditTests.test_invalid_coordinates) ... ok
+test_invalid_structure (test_audit.AuditTests.test_invalid_structure) ... ok
+test_legacy_crs (test_audit.AuditTests.test_legacy_crs) ... ok
+test_malformed_lines_and_rings (test_audit.AuditTests.test_malformed_lines_and_rings) ... ok
+test_missing_unexpected_duplicate (test_audit.AuditTests.test_missing_unexpected_duplicate) ... ok
+test_no_case_normalization_or_heuristic_name (test_audit.AuditTests.test_no_case_normalization_or_heuristic_name) ... ok
+test_nonfinite_and_duplicate_json_rejected (test_audit.AuditTests.test_nonfinite_and_duplicate_json_rejected) ... ok
+test_null_feature_id_is_warning_but_custom_id_required (test_audit.AuditTests.test_null_feature_id_is_warning_but_custom_id_required) ... ok
+test_subdivision (test_audit.AuditTests.test_subdivision) ... ok
+test_truncation_counts_exact (test_audit.AuditTests.test_truncation_counts_exact) ... ok
+test_unknown_subdivision_parent (test_audit.AuditTests.test_unknown_subdivision_parent) ... ok
+
+----------------------------------------------------------------------
+Ran 18 tests in 0.011s
+
+OK

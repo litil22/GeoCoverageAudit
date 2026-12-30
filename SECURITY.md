@@ -1,0 +1,2 @@
+# Security
+The tool is local/offline and does not intentionally make network calls or execute input content. Do not supply confidential catalogues to public issue trackers. Report security vulnerabilities through the repository's private vulnerability-reporting facility if enabled; otherwise request a private contact in the issue tracker without publishing exploit detail or confidential data. Current supported line: 0.1.x. Keep Python and packaging tools updated.

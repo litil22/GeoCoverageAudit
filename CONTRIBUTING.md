@@ -1,0 +1,2 @@
+# Contributing
+Use synthetic or clearly authorized fixtures. Describe the observed issue, expected behavior and exact reproduction. Keep code matching strict and explicit; never guess geographic identity or silently modify source data. Add regression tests for behavior changes and run the full unittest suite and wheel smoke test. Preserve the source's own vocabulary and license. For scope expansion, explain which geometry or reference convention is actually supported. Do not claim topology validation or geographic truth from a structural check.

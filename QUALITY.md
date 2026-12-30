@@ -1,0 +1,4 @@
+# Verification (local release 0.1.0)
+Python 3.12.16; setuptools 84.2.1; wheel 0.48.0. Eighteen unittest cases passed from source, then eighteen passed again from the actual installed wheel in a clean venv (without package index/network dependency install). Clean and subdivision CLI examples exited 0; malformed fixture exited 1 with 6 errors (unclosed ring, coordinate range, unexpected code, repeated code/ID, missing code totals checked in generated report) and a null-geometry warning. Input failures unit-tested exit 2. See exact generated examples/faulty-report.json and test-report.txt. 
+Wheel SHA-256: 84e5d40ed349f9b12ddf4f8f9af4262102aadf5f377cefee2f78edea87a76e63.
+GitHub CI workflow defines Windows/Ubuntu and Python 3.10/3.12/3.13; hosted CI is not run yet. No claims about full topology or up-to-date ISO boundaries. No public release or PyPI registration performed in this isolated build.
